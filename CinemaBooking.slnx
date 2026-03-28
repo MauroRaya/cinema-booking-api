@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <File Path=".gitignore" />
+    <Project Path="src/CinemaBooking.API/CinemaBooking.API.csproj" />
+    <Project Path="src/CinemaBooking.Application/CinemaBooking.Application.csproj" />
+    <Project Path="src/CinemaBooking.Domain/CinemaBooking.Domain.csproj" />
+    <Project Path="src/CinemaBooking.Infrastructure/CinemaBooking.Infrastructure.csproj" />
+  </Folder>
+</Solution>
